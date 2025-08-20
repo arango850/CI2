@@ -1,0 +1,10 @@
+com\example\servlets\ServletTest.class
+com\example\model\Game.class
+com\example\services\IGameService.class
+com\example\repository\GameRepositoryImpl.class
+com\example\beans\BeanA.class
+com\example\Main.class
+com\example\services\GameServiceImpl.class
+com\example\servlets\AppServlet.class
+com\example\repository\IGameRepository.class
+com\example\servlets\ReportServlet.class
