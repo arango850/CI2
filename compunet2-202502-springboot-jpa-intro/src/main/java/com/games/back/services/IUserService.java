@@ -3,7 +3,6 @@ package com.games.back.services;
 import java.sql.Timestamp;
 import java.util.List;
 
-import com.games.back.model.Role;
 import com.games.back.model.User;
 
 public interface IUserService {
@@ -16,4 +15,5 @@ public interface IUserService {
     List<User> findUsernameContaining(String username);
     List<User> findByCreaterAtAfter(Timestamp date);
     //List<Role> findRolesWithUsers();
+    List<User> findByRoleName(String roleName);
 }

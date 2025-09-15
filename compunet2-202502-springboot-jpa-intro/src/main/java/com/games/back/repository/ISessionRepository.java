@@ -11,4 +11,5 @@ import com.games.back.model.Session;
 public interface ISessionRepository extends JpaRepository<Session,Long> {
 
     List<Session> findByStatus(String status);
+    List<Session> findByLocation(String location);
 }

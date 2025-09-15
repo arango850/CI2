@@ -8,4 +8,5 @@ public interface IGameService {
     List<Game> removeDefaultGames();
     Game save(Game game);
     List<Game> findByCategory(String category);
+    List<Game> findByPlayersRange(int min, int max);
 }

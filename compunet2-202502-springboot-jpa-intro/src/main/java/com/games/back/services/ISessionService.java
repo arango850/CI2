@@ -7,4 +7,5 @@ import com.games.back.model.Session;
 public interface ISessionService {
 
     List<Session> findByStatus(String status);
+    List<Session> findByLocation(String location);
 }

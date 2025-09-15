@@ -9,7 +9,6 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Repository;
 
-import com.games.back.model.Role;
 import com.games.back.model.User;
 
 @Repository
@@ -51,6 +50,9 @@ public interface IUserRepository extends JpaRepository<User, Long> {
 
     @Query("SELECT u FROM User u WHERE u.username = :username")
     List<User> findByUsernameParam(@Param("username") String username);
+
+    @Query("SELECT u FROM User u where u.role.name = :roleName")
+    List<User> fingByRoleName(@Param("roleName") String roleName);
 
 
 }

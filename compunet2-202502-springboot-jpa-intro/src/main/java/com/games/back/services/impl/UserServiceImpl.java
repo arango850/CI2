@@ -9,7 +9,6 @@ import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
-import com.games.back.model.Role;
 import com.games.back.model.User;
 import com.games.back.repository.IUserRepository;
 import com.games.back.services.IUserService;
@@ -66,6 +65,12 @@ public class UserServiceImpl implements IUserService {
         // TODO Auto-generated method stub
          logger.info("Fetching users created after: " + date);
     return usserRepository.findByCreatedAtGreaterThan(date);
+    }
+
+    @Override
+    public List<User> findByRoleName(String roleName){
+        logger.info("Fetching users with role: " + roleName);
+        return usserRepository.findByUsername(roleName);
     }
 
     

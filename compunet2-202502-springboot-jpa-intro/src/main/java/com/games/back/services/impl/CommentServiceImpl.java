@@ -1,5 +1,6 @@
 package com.games.back.services.impl;
 
+import java.sql.Timestamp;
 import java.util.List;
 import java.util.logging.Logger;
 
@@ -22,6 +23,13 @@ public class CommentServiceImpl implements ICommentService{
     public List<Comment> findByUser(User user) {
         logger.info("Finding comments by user: " + user.getId());
         return commentRepository.findByUser(user);
+    }
+
+
+    @Override
+    public List<Comment> findByGameIdAndCreatedAtAfter(Long gameId, Timestamp date) {
+        // TODO Auto-generated method stub
+        return commentRepository.findByGameIdAndCreatedAtAfter(gameId, date);
     }
 
 

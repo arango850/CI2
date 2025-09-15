@@ -49,4 +49,8 @@ public class GameServiceImpl implements IGameService {
         // TODO Auto-generated method stub
         return gameRepository.findByCategory(category);
     }
+    @Override
+        public List<Game> findByPlayersRange(int min, int max) {
+        return gameRepository.findByPlayersRange(min, max);
+    }
 }

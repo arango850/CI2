@@ -24,4 +24,9 @@ public class SessionServiceImpl implements ISessionService{
         logger.info("Fetching sessions with status: " + status);
         return sessionRepository.findByStatus(status);
     }
+
+    @Override
+    public List<Session> findByLocation (String location){
+        return sessionRepository.findByLocation(location);
+    }
 }
